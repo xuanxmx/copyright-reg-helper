@@ -1,0 +1,154 @@
+{
+  "presets": {
+    "hebei_photo": {
+      "preset_id": "hebei_photo",
+      "platform_name": "河北省版权服务平台（摄影作品）",
+      "work_category": "摄影作品",
+      "upload_hint": "官网依次点：作品创作成果 → 一般照片文件 → 点击上传",
+      "min_size_mb": 2.0,
+      "max_size_mb": 20.0,
+      "allowed_formats": ["jpg", "jpeg", "bmp", "png"],
+      "output_format": "jpg",
+      "title_max_cn_chars": 20,
+      "duplicate_title_allowed": false,
+      "fields": [
+        {
+          "key": "作品简介",
+          "label": "作品简介",
+          "group": "作品自愿登记说明",
+          "min_chars": 50,
+          "max_chars": 2000,
+          "hint": "客观描述画面主体、场景、光线色彩、构图与表达的情感"
+        },
+        {
+          "key": "作者身份",
+          "label": "作者身份",
+          "group": "创作过程说明",
+          "min_chars": 50,
+          "max_chars": 1200,
+          "hint": "说明作者身份、日常摄影习惯与记录习惯（脱敏且避免每条完全雷同）"
+        },
+        {
+          "key": "创作起因",
+          "label": "创作起因",
+          "group": "创作过程说明",
+          "min_chars": 50,
+          "max_chars": 1200,
+          "hint": "结合具体时间/场合说明为什么想拍下这一瞬间"
+        },
+        {
+          "key": "具体过程",
+          "label": "具体过程",
+          "group": "创作过程说明",
+          "min_chars": 50,
+          "max_chars": 1200,
+          "hint": "描述机位、视角、构图取景、光线把握与按下快门的过程"
+        },
+        {
+          "key": "使用过程",
+          "label": "使用过程",
+          "group": "创作过程说明",
+          "min_chars": 50,
+          "max_chars": 1200,
+          "hint": "说明照片保存、个人留念、分享展示等实际使用情况"
+        },
+        {
+          "key": "独创性说明",
+          "label": "独创性说明",
+          "group": "作品自愿登记说明",
+          "min_chars": 50,
+          "max_chars": 2000,
+          "hint": "声明由本人独立拍摄构图完成、享有完整著作权且无侵权"
+        }
+      ],
+      "excel_columns": [
+        {"key": "序号", "width": 6},
+        {"key": "作品名称", "width": 16},
+        {"key": "完成时间", "width": 12},
+        {"key": "完成地点", "width": 24},
+        {"key": "作品简介", "width": 36},
+        {"key": "作者身份", "width": 28},
+        {"key": "创作起因", "width": 32},
+        {"key": "具体过程", "width": 32},
+        {"key": "使用过程", "width": 32},
+        {"key": "独创性说明", "width": 34}
+      ]
+    },
+    "national_3box_photo": {
+      "preset_id": "national_3box_photo",
+      "platform_name": "全国通用 3 栏式摄影作品登记模板",
+      "work_category": "摄影作品",
+      "upload_hint": "在官网点上传附件/照片按钮，弹出文件选择框",
+      "min_size_mb": 0.2,
+      "max_size_mb": 5.0,
+      "allowed_formats": ["jpg", "jpeg", "png"],
+      "output_format": "jpg",
+      "title_max_cn_chars": 30,
+      "duplicate_title_allowed": false,
+      "fields": [
+        {
+          "key": "作品简介",
+          "label": "作品简介",
+          "group": "作品说明",
+          "min_chars": 50,
+          "max_chars": 2000,
+          "hint": "客观描述画面内容、构图特征与主题情感"
+        },
+        {
+          "key": "创作过程说明",
+          "label": "创作过程说明",
+          "group": "作品说明",
+          "min_chars": 80,
+          "max_chars": 3000,
+          "hint": "合并交代作者身份、创作时间地点与动机、取景拍摄步骤、作品使用情况"
+        },
+        {
+          "key": "独创性说明",
+          "label": "独创性说明",
+          "group": "作品说明",
+          "min_chars": 50,
+          "max_chars": 2000,
+          "hint": "声明本人独立构思并拍摄完成，体现独创性智力投入，权属清晰无抄袭"
+        }
+      ],
+      "excel_columns": [
+        {"key": "序号", "width": 6},
+        {"key": "作品名称", "width": 18},
+        {"key": "完成时间", "width": 12},
+        {"key": "完成地点", "width": 24},
+        {"key": "作品简介", "width": 38},
+        {"key": "创作过程说明", "width": 44},
+        {"key": "独创性说明", "width": 36}
+      ]
+    },
+    "national_doc_photo": {
+      "preset_id": "national_doc_photo",
+      "platform_name": "通用单栏 / 创作说明书汇总模板",
+      "work_category": "摄影作品",
+      "upload_hint": "在官网点上传附件/照片按钮，弹出文件选择框",
+      "min_size_mb": 0.2,
+      "max_size_mb": 10.0,
+      "allowed_formats": ["jpg", "jpeg", "png"],
+      "output_format": "jpg",
+      "title_max_cn_chars": 30,
+      "duplicate_title_allowed": false,
+      "fields": [
+        {
+          "key": "创作说明书",
+          "label": "创作说明书（完整版）",
+          "group": "创作说明",
+          "min_chars": 150,
+          "max_chars": 5000,
+          "hint": "一段式包含：作品简介、创作目的与时间地点、拍摄过程与参数构图、独创性声明"
+        }
+      ],
+      "excel_columns": [
+        {"key": "序号", "width": 6},
+        {"key": "作品名称", "width": 18},
+        {"key": "完成时间", "width": 12},
+        {"key": "完成地点", "width": 24},
+        {"key": "创作说明书", "width": 60}
+      ]
+    }
+  }
+}

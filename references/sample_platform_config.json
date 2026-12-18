@@ -1,0 +1,38 @@
+{
+  "preset_id": "custom_province_example",
+  "platform_name": "XX省作品自愿登记平台（自定义示例）",
+  "work_category": "摄影作品",
+  "upload_hint": "在官网点上传附件/照片按钮，弹出文件选择框",
+  "min_size_mb": 0.5,
+  "max_size_mb": 5.0,
+  "allowed_formats": ["jpg", "jpeg", "png"],
+  "output_format": "jpg",
+  "title_max_cn_chars": 25,
+  "duplicate_title_allowed": false,
+  "fields": [
+    {
+      "key": "作品简介",
+      "label": "作品简介",
+      "group": "作品说明",
+      "min_chars": 50,
+      "max_chars": 1500,
+      "hint": "描述照片画面内容与主题"
+    },
+    {
+      "key": "创作过程",
+      "label": "创作过程",
+      "group": "作品说明",
+      "min_chars": 60,
+      "max_chars": 2000,
+      "hint": "交代创作意图、拍摄时间地点、取景过程与用途"
+    },
+    {
+      "key": "独创性说明",
+      "label": "独创性说明",
+      "group": "作品说明",
+      "min_chars": 50,
+      "max_chars": 1500,
+      "hint": "声明独立创作，无版权纠纷"
+    }
+  ]
+}
